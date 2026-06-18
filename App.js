@@ -35,7 +35,7 @@ renderItem={({item}) => (
 <Text style={styles.name}>{item.name}</Text>
 <Text style={styles.status}>{item.status}</Text>
 <Text  style={styles.species}>{item.species}</Text>
-<Text style={styles.gender}>{item.gender}</Text>
+<Text style={[styles.gender, {color: `${item.gender === "Male" ? "#99bfed" : "#f92525ff"}`}]}>{item.gender}</Text>
 <Image source={item.image} style={styles.image}></Image>
   </View>
 ) }
